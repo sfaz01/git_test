@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stromtarife – Demo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#" aria-label="Startseite">
+          <span class="brand-mark" aria-hidden="true">e.on</span>
+        </a>
+        <nav class="primary-nav" aria-label="Hauptnavigation">
+          <ul>
+            <li class="active"><a href="#">Strom</a></li>
+            <li><a href="#">Erdgas</a></li>
+            <li><a href="#">Solar</a></li>
+            <li><a href="#">E-Mobilität</a></li>
+            <li><a href="#">Energiemanagement</a></li>
+            <li><a href="#">Wärmepumpe</a></li>
+            <li><a href="#">Internet</a></li>
+            <li><a href="#">Service</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-btn" aria-label="Mein Konto">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 21c0-4.418-3.582-8-8-8s-8 3.582-8 8" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+          </button>
+          <button class="icon-btn" aria-label="Suche">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-3.5-3.5" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="search-card" role="search">
+            <div class="search-grid">
+              <div class="field">
+                <label class="visually-hidden" for="zip">PLZ oder Ort</label>
+                <div class="input-wrap">
+                  <svg class="input-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M3 10.5C3 6.91 5.91 4 9.5 4S16 6.91 16 10.5 9.5 21 9.5 21 3 14.09 3 10.5Z"/></svg>
+                  <input id="zip" type="text" placeholder="PLZ oder Ort" />
+                </div>
+              </div>
+
+              <div class="segmented">
+                <span class="seg-label">Personen im Haushalt</span>
+                <div class="seg-buttons" role="tablist" aria-label="Personenzahl">
+                  <input type="radio" name="persons" id="p1" />
+                  <label for="p1">1</label>
+
+                  <input type="radio" name="persons" id="p2" checked />
+                  <label for="p2" aria-selected="true">2</label>
+
+                  <input type="radio" name="persons" id="p3" />
+                  <label for="p3">3</label>
+
+                  <input type="radio" name="persons" id="p4" />
+                  <label for="p4">4</label>
+
+                  <input type="radio" name="persons" id="p5" />
+                  <label for="p5">5</label>
+                </div>
+              </div>
+
+              <div class="field kwh">
+                <label for="kwh">oder kWh/Jahr</label>
+                <input id="kwh" type="text" inputmode="numeric" value="2.500" />
+              </div>
+
+              <div class="actions">
+                <button class="cta">Tarif finden</button>
+              </div>
+            </div>
+          </div>
+
+          <p class="alt-tariff">
+            Sie sind bereits Kunde und suchen nach einem alternativen E.ON Tarif?
+            <a class="link-arrow" href="#">E.ON Tarif wechseln <span aria-hidden="true">→</span></a>
+          </p>
+        </div>
+      </section>
+
+      <section class="features">
+        <div class="container">
+          <h1>Stromtarife mit ausgezeichnetem Kundenservice</h1>
+
+          <div class="features-grid">
+            <article class="feature">
+              <div class="feature-head">
+                <svg class="feature-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18"/></svg>
+                <h2>Digitaler 24/7 Service</h2>
+              </div>
+              <ul class="checklist">
+                <li>
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M20 6L9 17l-5-5"/></svg>
+                  Abschlagshöhe in Mein E.ON checken und anpassen
+                  <span class="info" aria-hidden="true">i</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M20 6L9 17l-5-5"/></svg>
+                  Zählerstand via Foto in der Mein E.ON App melden
+                  <span class="info" aria-hidden="true">i</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="feature">
+              <div class="feature-head">
+                <svg class="feature-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+                <h2>Kostenloser Wechselservice</h2>
+              </div>
+              <ul class="checklist">
+                <li>
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M20 6L9 17l-5-5"/></svg>
+                  Wir übernehmen die Kündigung Ihres alten Vertrages
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M20 6L9 17l-5-5"/></svg>
+                  Einfach beim Vertragsabschluss angeben und wir erledigen den Rest
+                </li>
+              </ul>
+            </article>
+
+            <article class="feature">
+              <div class="feature-head">
+                <svg class="feature-icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.77 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <h2>E.ON Vorteilswelt</h2>
+              </div>
+              <ul class="checklist">
+                <li>
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M20 6L9 17l-5-5"/></svg>
+                  Deutschlandweite Preisvorteile: reduzierte Eintrittspreise für Freizeitparks, Zoos und Museen
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M20 6L9 17l-5-5"/></svg>
+                  Rabatte für Sport- und Wellnessleistungen
+                </li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="rating">
+            <div class="rating-badge">
+              <span class="label">Unsere Bewertung:</span>
+              <strong>Hervorragend</strong>
+            </div>
+            <div class="stars" aria-label="5 von 5 Sternen">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <span class="reviews">54K Bewertungen</span>
+            <span class="trust">Trustpilot</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Diese Demo imitiert eine Beispielseite basierend auf einem Screenshot.</p>
+      </div>
+    </footer>
+  </body>
+</html>
